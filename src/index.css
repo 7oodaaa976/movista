@@ -1,0 +1,33 @@
+@import "tailwindcss";
+/* ===== Theme ===== */
+:root {
+  --brand: #d32f2f;
+
+  --bg-main: #06080f; 
+  --bg-card: #0e1220;
+  --bg-hover: #151a2e;
+  --border: rgba(255, 255, 255, 0.08);
+}
+
+html,
+body {
+  height: 100%;
+}
+body {
+  font-family: system-ui, "Cairo", sans-serif;
+  background: var(--bg-main);
+  color: #e5e7eb;
+}
+
+::selection {
+  background: rgba(211, 47, 47, 0.35);
+  color: #fff;
+}
+
+/* dropdown fix (90% of browsers) */
+select,
+option {
+  background-color: #0e1220;
+  color: #ffffff;
+}
+
